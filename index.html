@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هوية كارورة — دليل هوية بصرية كامل</title>
+<meta name="description" content="دليل الهوية البصرية: الشعار، الألوان، الخطوط، الشبكة، والتطبيقات — بأسس مكتوبة وسبب لكل قرار.">
+<style>
+  :root{
+    --maroon:#7a1f2b; --maroon-deep:#5b1620; --gold:#c6a15b; --gold-soft:#e6d3a8;
+    --cream:#faf5ec; --cream-2:#f3e9d8; --ink:#241a1c; --muted:#6f5f5a;
+    --ok:#2f8f5b; --bad:#b4453f; --line:#e6d9c6; --white:#fffdf8;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);font-size:16.5px;line-height:1.85;
+    font-family:"Segoe UI","Noto Naskh Arabic","Dubai","Sakkal Majalla",Tahoma,Arial,sans-serif;
+  }
+  a{color:var(--maroon)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  h1,h2,h3,h4{margin:0;line-height:1.35;letter-spacing:-.2px}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:10px}
+  h3{font-size:1.12rem;margin-bottom:8px}
+  p{margin:0 0 14px}
+  .muted{color:var(--muted)}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:40;background:rgba(250,245,236,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+  .nav-in{max-width:1080px;margin:0 auto;padding:10px 22px;display:flex;gap:8px;align-items:center;overflow-x:auto}
+  .nav-in a{font-size:.85rem;text-decoration:none;color:var(--muted);padding:6px 12px;border-radius:99px;white-space:nowrap}
+  .nav-in a:hover{background:var(--cream-2);color:var(--maroon)}
+  .nav-in .home{color:var(--maroon);font-weight:700}
+
+  /* cover */
+  .cover{
+    background:
+      radial-gradient(700px 340px at 78% -12%,rgba(198,161,91,.34),transparent 62%),
+      radial-gradient(560px 300px at 8% 116%,rgba(122,31,43,.14),transparent 60%),
+      var(--cream);
+    padding:58px 0 46px;border-bottom:1px solid var(--line);
+  }
+  .cover-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  @media (max-width:860px){.cover-grid{grid-template-columns:1fr}}
+  .eyebrow{color:var(--gold);font-weight:800;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+  .cover h1{font-size:clamp(1.8rem,4vw,2.9rem);margin-bottom:16px}
+  .cover p{color:#4c3d39;max-width:32em}
+  .badge-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+  .badge{background:var(--white);border:1px solid var(--line);color:var(--maroon);font-size:.76rem;font-weight:700;padding:5px 12px;border-radius:99px}
+  .lockup{
+    background:var(--white);border:1px solid var(--line);border-radius:20px;padding:34px 26px;
+    box-shadow:0 26px 50px -40px rgba(60,25,25,.7);text-align:center;
+  }
+  .lockup .mark{width:118px;height:118px;margin:0 auto 14px}
+  .lockup .name{font-size:1.5rem;font-weight:800;color:var(--maroon);letter-spacing:.2px}
+  .lockup .tag{font-size:.82rem;color:var(--muted);letter-spacing:.12em}
+
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:0}
+  .sec-intro{max-width:46em;margin-bottom:28px}
+  .sec-intro p{color:var(--muted);margin:0}
+
+  /* logo rules */
+  .logo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media (max-width:860px){.logo-grid{grid-template-columns:1fr}}
+  .tile{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+  .tile.dark{background:var(--maroon);border-color:var(--maroon-deep);color:var(--cream)}
+  .tile .cap{font-size:.78rem;color:var(--muted)}
+  .tile.dark .cap{color:var(--gold-soft)}
+  .grid-lines{background-image:linear-gradient(rgba(198,161,91,.45) 1px,transparent 1px),linear-gradient(90deg,rgba(198,161,91,.45) 1px,transparent 1px);background-size:14px 14px}
+
+  .rules{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+  @media (max-width:760px){.rules{grid-template-columns:1fr}}
+  .rule{display:flex;gap:12px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:.92rem}
+  .rule .ic{flex:0 0 24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;color:#fff}
+  .rule.yes .ic{background:var(--ok)}
+  .rule.no .ic{background:var(--bad)}
+  .rule b{display:block;margin-bottom:2px}
+
+  /* palette */
+  .palette{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media (max-width:900px){.palette{grid-template-columns:1fr 1fr}}
+  .sw{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--white);cursor:pointer;transition:.18s;text-align:start;padding:0;font-family:inherit}
+  .sw:hover{transform:translateY(-2px);box-shadow:0 14px 26px -20px rgba(60,25,25,.6)}
+  .sw .chip{height:92px;display:flex;align-items:flex-end;padding:10px;font-size:.78rem;font-weight:700}
+  .sw .meta{padding:10px 12px 12px}
+  .sw .meta b{display:block;font-size:.9rem}
+  .sw .meta code{font-size:.76rem;color:var(--muted);direction:ltr;display:block}
+  .sw .use{font-size:.74rem;color:var(--muted);margin-top:6px;display:block}
+
+  /* contrast table */
+  table{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:.88rem}
+  th,td{padding:10px 12px;text-align:start;border-bottom:1px solid var(--line)}
+  th{background:var(--cream-2);font-size:.8rem;letter-spacing:.04em}
+  tr:last-child td{border-bottom:0}
+  .verdict{font-weight:700;font-size:.8rem;padding:2px 8px;border-radius:99px;display:inline-block}
+  .v-ok{background:#e7f3ec;color:#1d6a44}
+  .v-large{background:#fdf1dc;color:#8a5a12}
+  .v-no{background:#fbe9e8;color:#8f2f2a}
+
+  /* contrast tool */
+  .tool{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:22px}
+  .tool-row{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field label{font-size:.78rem;color:var(--muted);font-weight:700}
+  select,button.btn{font-family:inherit;font-size:.9rem;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--cream);color:var(--ink);cursor:pointer}
+  .preview{margin-top:16px;border-radius:12px;padding:18px;font-size:1.05rem;font-weight:700;border:1px solid var(--line)}
+  .ratio{font-size:1.6rem;font-weight:800;color:var(--maroon);font-variant-numeric:tabular-nums;direction:ltr;display:inline-block}
+  .ratio-note{font-size:.85rem;color:var(--muted)}
+
+  /* type */
+  .scale-row{display:flex;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line);flex-wrap:wrap}
+  .scale-row .lbl{font-size:.74rem;color:var(--muted);min-width:130px;direction:ltr;text-align:start}
+  .scale-row .sample{flex:1;min-width:220px}
+  .font-card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:14px}
+  .font-card code{font-size:.78rem;color:var(--muted);direction:ltr;display:block;margin-top:8px}
+
+  /* applications */
+  .apps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media (max-width:900px){.apps{grid-template-columns:1fr}}
+  .card-mock{aspect-ratio:1.7;background:var(--maroon);border-radius:12px;color:var(--cream);padding:18px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 16px 30px -22px rgba(60,25,25,.8)}
+  .card-mock .l1{font-weight:800;font-size:1rem}
+  .card-mock .l2{font-size:.72rem;color:var(--gold-soft);letter-spacing:.06em}
+  .cert{background:var(--cream);border:2px solid var(--gold);border-radius:10px;padding:16px;text-align:center;aspect-ratio:1.41;display:flex;flex-direction:column;justify-content:center;gap:6px}
+  .cert .t{font-size:.72rem;color:var(--muted)}
+  .cert .n{font-weight:800;color:var(--maroon);font-size:.95rem}
+  .cert .line{height:1px;background:var(--gold);margin:6px auto;width:60%}
+  .post{aspect-ratio:1;background:linear-gradient(160deg,var(--cream-2),var(--cream));border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;justify-content:space-between}
+  .post .h{font-weight:800;font-size:1.05rem;color:var(--maroon);line-height:1.35}
+  .post .f{font-size:.72rem;color:var(--muted)}
+
+  /* voice */
+  .voice{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:760px){.voice{grid-template-columns:1fr}}
+  .voice-item{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .voice-item h4{font-size:.98rem;margin-bottom:6px;color:var(--maroon)}
+  .voice-item p{font-size:.9rem;color:var(--muted);margin:0}
+  .ex{margin-top:10px;font-size:.86rem;background:var(--cream-2);border-radius:8px;padding:8px 10px;color:#4a3b37}
+
+  footer{background:var(--ink);color:#a99c93;font-size:.82rem;padding:26px 0}
+  footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  footer a{color:var(--gold-soft);text-decoration:none}
+
+  .toast{position:fixed;inset-inline:0;bottom:24px;margin:auto;width:max-content;max-width:90vw;background:var(--ink);color:var(--cream);padding:10px 18px;border-radius:99px;font-size:.85rem;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none;z-index:80}
+  .toast.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="home" href="#top">هوية كارورة</a>
+    <a href="#logo">الشعار</a>
+    <a href="#colors">الألوان</a>
+    <a href="#type">الخطوط</a>
+    <a href="#grid">الشبكة</a>
+    <a href="#apps">التطبيقات</a>
+    <a href="#voice">الصوت</a>
+  </div>
+</nav>
+
+<header class="cover" id="top">
+  <div class="wrap cover-grid">
+    <div>
+      <div class="eyebrow">دليل الهوية البصرية · الإصدار ١٫٠</div>
+      <h1>هوية كارورة</h1>
+      <p>هوية بصرية لمصممة تعلّم إلكتروني: قوس، وسلّم، ومارون، ودهبي. كل قرار هنا مكتوب معاه سببه — لأن الهوية اللي من غير أسباب بتنهار أول ما حد غيرك يستخدمها.</p>
+      <div class="badge-row">
+        <span class="badge">٨ ألوان بمعايير وصول</span>
+        <span class="badge">٣ أوزان خط</span>
+        <span class="badge">شبكة ٨ نقط</span>
+        <span class="badge">أدوات تفاعلية</span>
+      </div>
+    </div>
+    <div class="lockup">
+      <svg class="mark" viewBox="0 0 120 120" role="img" aria-label="شعار كارورة: قوس وسلّم">
+        <rect x="2" y="2" width="116" height="116" rx="26" fill="#7a1f2b"/>
+        <path d="M34 92V52a26 26 0 0 1 52 0v40" fill="none" stroke="#c6a15b" stroke-width="5" stroke-linecap="round"/>
+        <path d="M40 92h12V76h12V60h12V44" fill="none" stroke="#faf5ec" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="name">فاطمة عبد الفتاح</div>
+      <div class="tag">تصميم تعلّم · كارورة</div>
+    </div>
+  </div>
+</header>
+
+<section id="logo">
+  <div class="wrap">
+    <div class="sec-intro">
+      <div class="eyebrow">٠١ — الشعار</div>
+      <h2>قوس وسلّم: البوابة والتدرّج</h2>
+      <p>القوس هو البوابة اللي المتدرب بيدخل منها الموضوع، والسلّم هو التدرّج من معلومة لمهارة. الاتنين في مربع واحد بحواف دائرية، لأن الشغل بيحصل جوّه إطار واضح.</p>
+    </div>
+
+    <div class="logo-grid">
+      <div class="tile">
+        <svg width="96" height="96" viewBox="0 0 120 120" aria-label="النسخة الأساسية">
+          <rect x="2" y="2" width="116" height="116" rx="26" fill="#7a1f2b"/>
+          <path d="M34 92V52a26 26 0 0 1 52 0v40" fill="none" stroke="#c6a15b" stroke-width="5" stroke-linecap="round"/>
+          <path d="M40 92h12V76h12V60h12V44" fill="none" stroke="#faf5ec" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <b>الأساسية</b>
+        <span class="cap">مارون + دهبي + كريمي. تُستخدم في ٩٠٪ من الحالات.</span>
+      </div>
+      <div class="tile dark">
+        <svg width="96" height="96" viewBox="0 0 120 120" aria-label="نسخة أحادية على المارون">
+          <rect x="2" y="2" width="116" height="116" rx="26" fill="none" stroke="#e6d3a8" stroke-width="3"/>
+          <path d="M34 92V52a26 26 0 0 1 52 0v40" fill="none" stroke="#e6d3a8" stroke-width="5" stroke-linecap="round"/>
+          <path d="M40 92h12V76h12V60h12V44" fill="none" stroke="#faf5ec" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <b>على خلفية مارون</b>
+        <span class="cap">الإطار بالدهبي الفاتح عشان يبان على الغامق.</span>
+      </div>
+      <div class="tile">
+        <svg width="96" height="96" viewBox="0 0 120 120" aria-label="نسخة شبكية">
+          <rect x="2" y="2" width="116" height="116" rx="26" fill="none" stroke="#241a1c" stroke-width="4"/>
+          <path d="M34 92V52a26 26 0 0 1 52 0v40" fill="none" stroke="#241a1c" stroke-width="5" stroke-linecap="round"/>
+          <path d="M40 92h12V76h12V60h12V44" fill="none" stroke="#241a1c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <b>أحادية اللون</b>
+        <span class="cap">للفاكس والأختام والطباعة بلون واحد.</span>
+      </div>
+    </div>
+
+    <div class="rules">
+      <div class="rule yes"><span class="ic">✓</span><div><b>مساحة حماية = نصف عرض المربع</b>من كل ناحية. مفيش نص أو عنصر بيقرب أكتر من كده.</div></div>
+      <div class="rule no"><span class="ic">✕</span><div><b>ممنوع تمديد الشعار أو ضغطه</b>النسبة ١:١ دايمًا. لو المساحة ضيقة، صغّر الحجم مش النسبة.</div></div>
+      <div class="rule yes"><span class="ic">✓</span><div><b>أصغر حجم مسموح: ٢٤px</b>تحت كده السلّم بيدوب وبيبقى خط. استخدم النسخة الأحادية بدل التصغير الزيادة.</div></div>
+      <div class="rule no"><span class="ic">✕</span><div><b>ممنوع ظل أو تدرّج أو دوران</b>الشعار مسطّح بطبقتين لون بس، وبيمشي أفقي على طول.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="colors">
+  <div class="wrap">
+    <div class="sec-intro">
+      <div class="eyebrow">٠٢ — الألوان</div>
+      <h2>مارون للثقة، دهبي للقيمة، كريمي للقراءة الطويلة</h2>
+      <p>الكريمي مش أبيض، والمارون مش أحمر. الفرق ده مقصود: الكريمي بيقلّل إجهاد العين في محتوى بيتقرأ ١٠ دقايق، والمارون بيقول جدية من غير نبرة تحذير. اضغط على أي لون عشان تاخد الكود.</p>
+    </div>
+
+    <div class="palette" id="palette">
+      <button class="sw" data-hex="#7a1f2b"><span class="chip" style="background:#7a1f2b;color:#faf5ec">الأساسي</span><span class="meta"><b>مارون</b><code>#7A1F2B</code><code>rgb(122, 31, 43)</code><span class="use">العناوين، الأزرار، الهوية. ٩٤٪ من الاستخدام.</span></span></button>
+      <button class="sw" data-hex="#5b1620"><span class="chip" style="background:#5b1620;color:#e6d3a8">الغامق</span><span class="meta"><b>مارون غامق</b><code>#5B1620</code><code>rgb(91, 22, 32)</code><span class="use">خلفيات الأقسام، حالات التحويم.</span></span></button>
+      <button class="sw" data-hex="#c6a15b"><span class="chip" style="background:#c6a15b;color:#3b2a12">اللمسة</span><span class="meta"><b>دهبي</b><code>#C6A15B</code><code>rgb(198, 161, 91)</code><span class="use">الأرقام، الأيقونات، العناوين الكبيرة. مش للنص الصغير.</span></span></button>
+      <button class="sw" data-hex="#e6d3a8"><span class="chip" style="background:#e6d3a8;color:#5b1620">الفاتح</span><span class="meta"><b>دهبي فاتح</b><code>#E6D3A8</code><code>rgb(230, 211, 168)</code><span class="use">حدود على الغامق، تظليل خفيف.</span></span></button>
+      <button class="sw" data-hex="#faf5ec"><span class="chip" style="background:#faf5ec;color:#241a1c">الخلفية</span><span class="meta"><b>كريمي</b><code>#FAF5EC</code><code>rgb(250, 245, 236)</code><span class="use">الخلفية الأساسية لكل الصفحات.</span></span></button>
+      <button class="sw" data-hex="#f3e9d8"><span class="chip" style="background:#f3e9d8;color:#241a1c">الطبقة</span><span class="meta"><b>كريمي غامق</b><code>#F3E9D8</code><code>rgb(243, 233, 216)</code><span class="use">كروت داخل الصفحة، جداول.</span></span></button>
+      <button class="sw" data-hex="#241a1c"><span class="chip" style="background:#241a1c;color:#faf5ec">النص</span><span class="meta"><b>حبر</b><code>#241A1C</code><code>rgb(36, 26, 28)</code><span class="use">كل نص أساسي. مش أسود صافي.</span></span></button>
+      <button class="sw" data-hex="#2f8f5b"><span class="chip" style="background:#2f8f5b;color:#ffffff">تغذية راجعة</span><span class="meta"><b>أخضر صح</b><code>#2F8F5B</code><code>rgb(47, 143, 91)</code><span class="use">حالات الإجابة الصح في الموديولات.</span></span></button>
+    </div>
+
+    <h3 style="margin-top:34px">نسب التباين المقاسة فعلًا</h3>
+    <p class="muted" style="font-size:.9rem">محسوبة بمعادلة WCAG 2.1 (L1 + 0.05) ÷ (L2 + 0.05). الحد الأدنى للنص العادي ٤٫٥:١، وللعناوين الكبيرة ٣:١.</p>
+    <table>
+      <thead><tr><th>التركيبة</th><th>النسبة</th><th>الحكم</th></tr></thead>
+      <tbody>
+        <tr><td>حبر على كريمي</td><td><span class="ratio">15.6</span></td><td><span class="verdict v-ok">AAA — نص طويل</span></td></tr>
+        <tr><td>مارون على كريمي</td><td><span class="ratio">9.39</span></td><td><span class="verdict v-ok">AAA — عناوين وأزرار</span></td></tr>
+        <tr><td>كريمي على مارون</td><td><span class="ratio">9.39</span></td><td><span class="verdict v-ok">AAA — أزرار وأقسام غامقة</span></td></tr>
+        <tr><td>رمادي على كريمي</td><td><span class="ratio">5.59</span></td><td><span class="verdict v-ok">AA — نص ثانوي</span></td></tr>
+        <tr><td>دهبي على مارون</td><td><span class="ratio">4.2</span></td><td><span class="verdict v-large">عناوين كبيرة فقط</span></td></tr>
+        <tr><td>دهبي على كريمي</td><td><span class="ratio">2.24</span></td><td><span class="verdict v-no">ممنوع للنص — زينة فقط</span></td></tr>
+        <tr><td>دهبي فاتح على مارون غامق</td><td><span class="ratio">9.01</span></td><td><span class="verdict v-ok">AAA</span></td></tr>
+        <tr><td>أحمر خطأ على خلفيته</td><td><span class="ratio">4.74</span></td><td><span class="verdict v-ok">AA — رسائل الخطأ</span></td></tr>
+      </tbody>
+    </table>
+
+    <div class="tool">
+      <h3>أداة فحص التباين</h3>
+      <p class="muted" style="font-size:.9rem">اختار لونين وشوف النسبة قبل ما تستخدمهم في أي شاشة تدريب.</p>
+      <div class="tool-row">
+        <div class="field"><label for="c1">اللون الأول</label><select id="c1">
+          <option value="#7a1f2b">مارون</option><option value="#5b1620">مارون غامق</option>
+          <option value="#c6a15b">دهبي</option><option value="#e6d3a8">دهبي فاتح</option>
+          <option value="#faf5ec" selected>كريمي</option><option value="#f3e9d8">كريمي غامق</option>
+          <option value="#241a1c">حبر</option><option value="#2f8f5b">أخضر صح</option><option value="#b4453f">أحمر خطأ</option>
+        </select></div>
+        <div class="field"><label for="c2">اللون الثاني</label><select id="c2">
+          <option value="#7a1f2b" selected>مارون</option><option value="#5b1620">مارون غامق</option>
+          <option value="#c6a15b">دهبي</option><option value="#e6d3a8">دهبي فاتح</option>
+          <option value="#faf5ec">كريمي</option><option value="#f3e9d8">كريمي غامق</option>
+          <option value="#241a1c">حبر</option><option value="#2f8f5b">أخضر صح</option><option value="#b4453f">أحمر خطأ</option>
+        </select></div>
+        <button class="btn" id="swap" type="button">اعكس اللونين</button>
+      </div>
+      <div class="preview" id="prev">نموذج نص بهذين اللونين</div>
+      <p style="margin-top:10px"><span class="ratio" id="ratio">—</span> <span class="ratio-note" id="rnote"></span></p>
+    </div>
+  </div>
+</section>
+
+<section id="type">
+  <div class="wrap">
+    <div class="sec-intro">
+      <div class="eyebrow">٠٣ — الخطوط</div>
+      <h2>خطوط النظام، مش خطوط مستضافة</h2>
+      <p>الهوية مبنية على خطوط النظام (Segoe UI، Noto Naskh Arabic، Dubai، Sakkal Majalla) — بدون تحميل أي خط خارجي. السبب عملي: صفحات التدريب بتفتح جوّه شبكات شركات مقفولة، والخط اللي مش بيحمّل بيوقّف الصفحة. العربي هنا بيتظبط بالحجم وارتفاع السطر، مش بنوع الخط.</p>
+    </div>
+
+    <div class="font-card">
+      <div class="eyebrow">العربي — الأساسي</div>
+      <div style="font-size:2.1rem;font-weight:800;color:var(--maroon);line-height:1.3">التعلّم مش قراية، التعلّم قرار</div>
+      <div style="font-size:1.15rem;margin-top:10px">ارتفاع السطر ١٫٨٥ للنص الطويل، و١٫٣ للعناوين. المسافة بين الحروف صفر أو سالبة بسيطة في العناوين الكبيرة فقط.</div>
+      <code>font-family: "Segoe UI", "Noto Naskh Arabic", "Dubai", "Sakkal Majalla", Tahoma, Arial, sans-serif;</code>
+    </div>
+
+    <div class="font-card">
+      <div class="eyebrow">اللاتيني — للمصطلحات</div>
+      <div style="font-size:1.5rem;font-weight:700;letter-spacing:-.2px">Storyline · Moodle · SCORM 1.2</div>
+      <div style="font-size:.95rem;margin-top:8px;color:var(--muted)">المصطلح الإنجليزي بيفضل لاتيني جوه الجملة العربية، ومش بيتكتب بين قوسين إلا أول مرة.</div>
+      <code>font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;</code>
+    </div>
+
+    <h3 style="margin-top:26px">سلّم الأحجام</h3>
+    <div>
+      <div class="scale-row"><span class="lbl">Display / 44px / 700</span><span class="sample" style="font-size:2.75rem;font-weight:800;line-height:1.2">عنوان غلاف</span></div>
+      <div class="scale-row"><span class="lbl">H1 / 34px / 700</span><span class="sample" style="font-size:2.125rem;font-weight:700;line-height:1.3">عنوان قسم رئيسي</span></div>
+      <div class="scale-row"><span class="lbl">H2 / 26px / 700</span><span class="sample" style="font-size:1.625rem;font-weight:700">عنوان فرعي</span></div>
+      <div class="scale-row"><span class="lbl">H3 / 20px / 700</span><span class="sample" style="font-size:1.25rem;font-weight:700">عنوان كارت</span></div>
+      <div class="scale-row"><span class="lbl">Body / 17px / 400</span><span class="sample" style="font-size:1.0625rem">نص الشرح الأساسي — أطول ارتفاع سطر في السلّم: ١٫٨٥.</span></div>
+      <div class="scale-row"><span class="lbl">Small / 15px / 400</span><span class="sample" style="font-size:.9375rem;color:var(--muted)">ملاحظات وتفاصيل ثانوية.</span></div>
+      <div class="scale-row"><span class="lbl">Caption / 12.5px / 700</span><span class="sample" style="font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--gold)">LABEL / كابشن</span></div>
+    </div>
+    <p class="muted" style="font-size:.88rem;margin-top:12px">طول السطر المستهدف: ٦٠–٧٥ حرف عربي. أطول من كده العين بتضيع السطر في الرجوع.</p>
+  </div>
+</section>
+
+<section id="grid">
+  <div class="wrap">
+    <div class="sec-intro">
+      <div class="eyebrow">٠٤ — الشبكة والزخرفة</div>
+      <h2>٨ نقط، و١٢ عمود، وزخرفة واحدة</h2>
+      <p>كل مسافة في الهوية من مضاعفات ٨: ٨ / ١٦ / ٢٤ / ٣٢ / ٤٨ / ٦٤. الزخرفة واحدة بس — القوس المتكرر — وبتستخدم كخلفية خفيفة، مش كعنصر تاني بيزاحم المحتوى.</p>
+    </div>
+
+    <div class="logo-grid">
+      <div class="tile grid-lines" style="min-height:150px"><b>٨ نقط</b><span class="cap">المسافات كلها من مضاعفات ٨px</span></div>
+      <div class="tile" style="min-height:150px;background:var(--cream-2)">
+        <svg width="100%" height="90" viewBox="0 0 200 90" aria-label="زخرفة القوس">
+          <g fill="none" stroke="#c6a15b" stroke-width="2" opacity=".85">
+            <path d="M20 80V50a20 20 0 0 1 40 0v30"/><path d="M70 80V50a20 20 0 0 1 40 0v30"/><path d="M120 80V50a20 20 0 0 1 40 0v30"/>
+          </g>
+        </svg>
+        <span class="cap">القوس المتكرر — خلفية أقسام</span>
+      </div>
+      <div class="tile" style="min-height:150px">
+        <div style="display:grid;grid-template-columns:repeat(12,1fr);gap:3px;width:100%">
+          <i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i><i style="height:70px;background:rgba(122,31,43,.14);display:block"></i>
+        </div>
+        <span class="cap">١٢ عمود · هامش ٢٢px · أقصى عرض ١٠٨٠px</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="apps">
+  <div class="wrap">
+    <div class="sec-intro">
+      <div class="eyebrow">٠٥ — التطبيقات</div>
+      <h2>الهوية على سطح حقيقي</h2>
+      <p>ثلاث تطبيقات بتغطي أغلب الاستخدام: كارت شخصي، شهادة إتمام كورس، وبوست سوشيال. كلها مبنية بنفس القواعد — مفيش لون أو خط برّه الدليل.</p>
+    </div>
+    <div class="apps">
+      <div>
+        <div class="card-mock">
+          <svg width="34" height="34" viewBox="0 0 120 120" aria-hidden="true">
+            <rect x="4" y="4" width="112" height="112" rx="24" fill="none" stroke="#e6d3a8" stroke-width="4"/>
+            <path d="M36 90V52a24 24 0 0 1 48 0v38" fill="none" stroke="#c6a15b" stroke-width="5" stroke-linecap="round"/>
+            <path d="M42 90h11V75h11V60h11V45" fill="none" stroke="#faf5ec" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <div class="l1">فاطمة عبد الفتاح</div>
+            <div class="l2">تصميم تعلّم إلكتروني · القاهرة</div>
+          </div>
+        </div>
+        <p class="muted" style="font-size:.8rem;margin-top:8px">كارت شخصي — مارون كامل، شعار أحادي دهبي.</p>
+      </div>
+      <div>
+        <div class="cert">
+          <div class="t">شهادة إتمام</div>
+          <div class="n">التصيّد الإلكتروني</div>
+          <div class="line"></div>
+          <div style="font-size:.7rem;color:var(--muted)">٨ أسئلة · ٨ دقائق · تقييم ٨٧٪</div>
+          <svg width="26" height="26" viewBox="0 0 120 120" style="margin:4px auto" aria-hidden="true">
+            <rect x="4" y="4" width="112" height="112" rx="24" fill="#7a1f2b"/>
+            <path d="M36 90V52a24 24 0 0 1 48 0v38" fill="none" stroke="#c6a15b" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <p class="muted" style="font-size:.8rem;margin-top:8px">شهادة — كريمي بإطار دهبي، شعار صغير أسفل.</p>
+      </div>
+      <div>
+        <div class="post">
+          <div class="h">٣ أسئلة بتكشف أي كورس مش هيخلص</div>
+          <div class="f">كارورة · تصميم تعلّم</div>
+        </div>
+        <p class="muted" style="font-size:.8rem;margin-top:8px">بوست سوشيال — عنوان كبير، توقيع صغير.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="voice">
+  <div class="wrap">
+    <div class="sec-intro">
+      <div class="eyebrow">٠٦ — الصوت</div>
+      <h2>بتتكلم إزاي لما محدش شايفك</h2>
+      <p>الهوية مش ألوان بس. الأربع قواعد دي هي الفرق بين محتوى بيبيع ومحتوى بيقول «احترافي وخبرة سنوات».</p>
+    </div>
+    <div class="voice">
+      <div class="voice-item">
+        <h4>١. رقم قبل صفة</h4>
+        <p>مفيش «خبرة واسعة». فيه رقم أو مفيش جملة.</p>
+        <div class="ex">بدل «خبرة كبيرة في التصميم» ← «١٠ موديولات تفاعلية منشورة، تقدر تفتحها»</div>
+      </div>
+      <div class="voice-item">
+        <h4>٢. فعل قبل وصف</h4>
+        <p>ابدأ باللي المتدرب بيعمله، مش باللي الموديول بيحتويه.</p>
+        <div class="ex">بدل «موديول شامل عن التصيّد» ← «اقرأ ٦ رسائل وقرّر: تصيّد ولا سليمة»</div>
+      </div>
+      <div class="voice-item">
+        <h4>٣. عامية في السوشيال، فصحى مبسّطة في الكورس</h4>
+        <p>السوشيال بيتبني على القرب. الكورس بيتبني على الوضوح. مش نفس النبرة.</p>
+        <div class="ex">بوست: «الموظف اللي مش فاهم ليه بيتدرب، مش هيتدرب» · كورس: «اختر الإجراء الأنسب في الحالة التالية»</div>
+      </div>
+      <div class="voice-item">
+        <h4>٤. مفيش وعد مش مقدر أسلّمه</h4>
+        <p>مفيش «نتائج مضمونة» ولا أرقام عملاء مش موجودة. الوعد = الشغل اللي موجود فعلًا.</p>
+        <div class="ex">بدل «هنضاعف نسبة إكمال الكورسات ٣ أضعاف» ← «الموديول بيقسّم المحتوى لقرارات كل ٤٠ ثانية»</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> هوية كارورة — فاطمة عبد الفتاح. دليل هوية مفتوح للاستخدام في مشاريعها.</span>
+    <span><a href="https://github.com/karoura00-lab" target="_blank" rel="noopener">GitHub</a></span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast'), toastT = null;
+  function say(msg){
+    toast.textContent = msg; toast.classList.add('on');
+    clearTimeout(toastT); toastT = setTimeout(function(){ toast.classList.remove('on'); }, 1800);
+  }
+
+  document.querySelectorAll('.sw').forEach(function(sw){
+    sw.addEventListener('click', function(){
+      var hex = sw.getAttribute('data-hex');
+      var done = function(){ say('تم نسخ ' + hex.toUpperCase()); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(hex).then(done).catch(function(){ say(hex.toUpperCase()); });
+      } else {
+        var ta = document.createElement('textarea'); ta.value = hex; document.body.appendChild(ta);
+        ta.select(); try { document.execCommand('copy'); done(); } catch(e){ say(hex.toUpperCase()); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // contrast tool
+  function lum(hex){
+    var h = hex.replace('#','');
+    var c = [parseInt(h.substr(0,2),16), parseInt(h.substr(2,2),16), parseInt(h.substr(4,2),16)].map(function(v){
+      v = v/255; return v <= 0.03928 ? v/12.92 : Math.pow((v+0.055)/1.055, 2.4);
+    });
+    return 0.2126*c[0] + 0.7152*c[1] + 0.0722*c[2];
+  }
+  function ratio(a,b){
+    var la = lum(a), lb = lum(b), hi = Math.max(la,lb), lo = Math.min(la,lb);
+    return (hi + 0.05) / (lo + 0.05);
+  }
+  var c1 = document.getElementById('c1'), c2 = document.getElementById('c2');
+  var prev = document.getElementById('prev'), ratioEl = document.getElementById('ratio'), note = document.getElementById('rnote');
+  function update(){
+    var a = c1.value, b = c2.value, r = ratio(a,b);
+    prev.style.background = a; prev.style.color = b;
+    ratioEl.textContent = r.toFixed(2) + ':1';
+    if (r >= 7) { note.textContent = 'AAA — مناسب لكل النصوص، حتى الصغيرة.'; }
+    else if (r >= 4.5) { note.textContent = 'AA — مناسب للنص العادي، مش للصغير جدًا.'; }
+    else if (r >= 3) { note.textContent = 'عنوان كبير فقط (١٨px+ عريض). مش للنص العادي.'; }
+    else { note.textContent = 'مرفوض للنص — زينة أو حدود فقط.'; }
+  }
+  c1.addEventListener('change', update); c2.addEventListener('change', update);
+  document.getElementById('swap').addEventListener('click', function(){
+    var a = c1.value; c1.value = c2.value; c2.value = a; update();
+  });
+  update();
+
+  document.getElementById('y').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
